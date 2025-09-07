@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jagan Padmanabhan - Personal Website</title>
+    <style>
+        /* CSS Reset and Base Styles - Easy to customize */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        /* Header Styles - Change colors and fonts here */
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 4rem 0;
+            text-align: center;
+        }
+        
+        .header-content h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            font-weight: 300;
+        }
+        
+        .header-content p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        
+        /* Container for all content - Adjust max-width as needed */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Navigation Styles - Easy to modify colors */
+        nav {
+            background-color: #fff;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 1rem 0;
+        }
+        
+        nav li {
+            margin: 0 2rem;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        nav a:hover {
+            color: #667eea;
+        }
+        
+        /* Section Styles - Modify spacing and backgrounds here */
+        section {
+            padding: 4rem 0;
+            margin: 2rem 0;
+        }
+        
+        .section-white {
+            background-color: #fff;
+        }
+        
+        .section-gray {
+            background-color: #f8f9fa;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            color: #333;
+        }
+        
+        /* Contact Info Styles - Easy to customize layout */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .contact-item {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-5px);
+        }
+        
+        .contact-item i {
+            font-size: 2rem;
+            color: #667eea;
+            margin-bottom: 1rem;
+        }
+        
+        .contact-item h3 {
+            margin-bottom: 1rem;
+            color: #333;
+        }
+        
+        .contact-item p {
+            color: #666;
+        }
+        
+        .contact-item a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+        
+        /* About Section Styles - Customize text layout */
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+        
+        /* Future Sections Placeholder - Ready for content */
+        .placeholder-section {
+            background-color: #f1f3f4;
+            border: 2px dashed #ccc;
+            text-align: center;
+            padding: 4rem 2rem;
+            margin: 2rem 0;
+            border-radius: 10px;
+        }
+        
+        .placeholder-section h2 {
+            color: #999;
+            margin-bottom: 1rem;
+        }
+        
+        .placeholder-section p {
+            color: #666;
+            font-style: italic;
+        }
+        
+        /* Footer Styles - Simple and clean */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 4rem;
+        }
+        
+        /* Responsive Design - Mobile-first approach */
+        @media (max-width: 768px) {
+            .header-content h1 {
+                font-size: 2rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+            
+            .contact-info {
+                grid-template-columns: 1fr;
+            }
+            
+            h2 {
+                font-size: 2rem;
+            }
+            
+            .container {
+                padding: 0 1rem;
+            }
+        }
+        
+        /* Utility Classes - Add more as needed */
+        .text-center {
+            text-align: center;
+        }
+        
+        .mt-2 {
+            margin-top: 2rem;
+        }
+        
+        .mb-2 {
+            margin-bottom: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Section - Update name and title here -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <h1>Jagan Padmanabhan</h1>
+                <p>Professional & Personal Website</p>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation Menu - Add more links as needed -->
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#projects">Projects</a></li>
+        </ul>
+    </nav>
+    
+    <!-- About Section - Customize content here -->
+    <section id="about" class="section-white">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>Welcome to my personal website. This space is designed to showcase my professional journey, share my thoughts, and connect with like-minded individuals. I believe in continuous learning and growth, both personally and professionally.</p>
+                <p class="mt-2">Feel free to explore and get in touch if you'd like to connect or collaborate on interesting projects.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section - Update contact information here -->
+    <section id="contact" class="section-gray">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i>📍</i>
+                    <h3>Location</h3>
+                    <p>Chittoor, Andhra Pradesh – 517 127</p>
+                </div>
+                <div class="contact-item">
+                    <i>📧</i>
+                    <h3>Email</h3>
+                    <p><a href="mailto:jagan@gmail.com">jagan@gmail.com</a></p>
+                </div>
+                <div class="contact-item">
+                    <i>📱</i>
+                    <h3>Phone</h3>
+                    <p>+91 9876543210</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Projects/Experience Section - Ready for future content -->
+    <section id="projects" class="section-white">
+        <div class="container">
+            <div class="placeholder-section">
+                <h2>Projects & Experience</h2>
+                <p>This section is ready for your projects, work experience, or portfolio items.</p>
+                <p>Simply replace this placeholder content with your actual projects and achievements.</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer - Update copyright and links as needed -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Jagan Padmanabhan. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <!-- Smooth Scrolling Script - Enhances navigation experience -->
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+        
+        // Add active navigation highlighting (optional enhancement)
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 100;
+                const sectionHeight = section.offsetHeight;
+                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                    current = section.getAttribute('id');
+                }
+            });
+            
+            navLinks.forEach(link => {
+                link.style.color = '#333';
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.style.color = '#667eea';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
