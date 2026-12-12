@@ -1,337 +1,751 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jagan Padmanabhan - Personal Website</title>
-    <style>
-        /* CSS Reset and Base Styles - Easy to customize */
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'Arial', sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f8f9fa;
-        }
-        
-        /* Header Styles - Change colors and fonts here */
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 4rem 0;
-            text-align: center;
-        }
-        
-        .header-content h1 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-            font-weight: 300;
-        }
-        
-        .header-content p {
-            font-size: 1.2rem;
-            opacity: 0.9;
-        }
-        
-        /* Container for all content - Adjust max-width as needed */
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-        
-        /* Navigation Styles - Easy to modify colors */
-        nav {
-            background-color: #fff;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        
-        nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            padding: 1rem 0;
-        }
-        
-        nav li {
-            margin: 0 2rem;
-        }
-        
-        nav a {
-            text-decoration: none;
-            color: #333;
-            font-weight: 500;
-            transition: color 0.3s ease;
-        }
-        
-        nav a:hover {
-            color: #667eea;
-        }
-        
-        /* Section Styles - Modify spacing and backgrounds here */
-        section {
-            padding: 4rem 0;
-            margin: 2rem 0;
-        }
-        
-        .section-white {
-            background-color: #fff;
-        }
-        
-        .section-gray {
-            background-color: #f8f9fa;
-        }
-        
-        h2 {
-            font-size: 2.5rem;
-            margin-bottom: 2rem;
-            text-align: center;
-            color: #333;
-        }
-        
-        /* Contact Info Styles - Easy to customize layout */
-        .contact-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-        
-        .contact-item {
-            background: white;
-            padding: 2rem;
-            border-radius: 10px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-            text-align: center;
-            transition: transform 0.3s ease;
-        }
-        
-        .contact-item:hover {
-            transform: translateY(-5px);
-        }
-        
-        .contact-item i {
-            font-size: 2rem;
-            color: #667eea;
-            margin-bottom: 1rem;
-        }
-        
-        .contact-item h3 {
-            margin-bottom: 1rem;
-            color: #333;
-        }
-        
-        .contact-item p {
-            color: #666;
-        }
-        
-        .contact-item a {
-            color: #667eea;
-            text-decoration: none;
-        }
-        
-        .contact-item a:hover {
-            text-decoration: underline;
-        }
-        
-        /* About Section Styles - Customize text layout */
-        .about-content {
-            max-width: 800px;
-            margin: 0 auto;
-            text-align: center;
-            font-size: 1.1rem;
-            line-height: 1.8;
-        }
-        
-        /* Future Sections Placeholder - Ready for content */
-        .placeholder-section {
-            background-color: #f1f3f4;
-            border: 2px dashed #ccc;
-            text-align: center;
-            padding: 4rem 2rem;
-            margin: 2rem 0;
-            border-radius: 10px;
-        }
-        
-        .placeholder-section h2 {
-            color: #999;
-            margin-bottom: 1rem;
-        }
-        
-        .placeholder-section p {
-            color: #666;
-            font-style: italic;
-        }
-        
-        /* Footer Styles - Simple and clean */
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 2rem 0;
-            margin-top: 4rem;
-        }
-        
-        /* Responsive Design - Mobile-first approach */
-        @media (max-width: 768px) {
-            .header-content h1 {
-                font-size: 2rem;
-            }
-            
-            nav ul {
-                flex-direction: column;
-                align-items: center;
-            }
-            
-            nav li {
-                margin: 0.5rem 0;
-            }
-            
-            .contact-info {
-                grid-template-columns: 1fr;
-            }
-            
-            h2 {
-                font-size: 2rem;
-            }
-            
-            .container {
-                padding: 0 1rem;
-            }
-        }
-        
-        /* Utility Classes - Add more as needed */
-        .text-center {
-            text-align: center;
-        }
-        
-        .mt-2 {
-            margin-top: 2rem;
-        }
-        
-        .mb-2 {
-            margin-bottom: 2rem;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padmanabhan Jagan | Data Analyst · Data Operations · Database Administration</title>
+<meta name="description" content="Padmanabhan Jagan – Data Analyst and Data Operations professional with 6+ years of experience in data validation, database administration, reporting and auditing. Based in Chittoor, Andhra Pradesh.">
+<meta property="og:title" content="Padmanabhan Jagan | Data Analyst">
+<meta property="og:description" content="6+ years in data management, validation, database administration and reporting. Python · Excel · Data Quality.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%230f766e'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'>PJ</text></svg>">
+<style>
+  /* ---------- Theme ---------- */
+  :root {
+    --bg: #f7f8fa;
+    --surface: #ffffff;
+    --surface-2: #f0f3f6;
+    --text: #14202e;
+    --muted: #5b6878;
+    --line: #e2e7ed;
+    --accent: #0f766e;
+    --accent-2: #14b8a6;
+    --accent-soft: #e6f4f2;
+    --navy: #0b1726;
+    --shadow: 0 1px 2px rgba(16,24,40,.05), 0 8px 24px rgba(16,24,40,.06);
+    --radius: 14px;
+  }
+  [data-theme="dark"] {
+    --bg: #0b1320;
+    --surface: #121c2b;
+    --surface-2: #182435;
+    --text: #e6edf5;
+    --muted: #9aa8b8;
+    --line: #233246;
+    --accent: #2dd4bf;
+    --accent-2: #5eead4;
+    --accent-soft: #11302f;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+    transition: background .3s, color .3s;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+
+  /* ---------- Nav ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: color-mix(in srgb, var(--bg) 85%, transparent);
+    backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; text-decoration: none; }
+  .brand-badge {
+    width: 34px; height: 34px; border-radius: 9px; background: var(--accent); color: #fff;
+    display: grid; place-items: center; font-size: 14px; font-weight: 800;
+  }
+  [data-theme="dark"] .brand-badge { color: #06201d; }
+  .nav-links { display: flex; gap: 4px; list-style: none; align-items: center; }
+  .nav-links a {
+    text-decoration: none; color: var(--muted); font-size: 14.5px; font-weight: 500;
+    padding: 8px 12px; border-radius: 8px; transition: color .2s, background .2s;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--accent); background: var(--accent-soft); }
+  .nav-actions { display: flex; gap: 8px; align-items: center; }
+  .icon-btn {
+    width: 38px; height: 38px; border-radius: 9px; border: 1px solid var(--line);
+    background: var(--surface); color: var(--text); cursor: pointer; display: grid; place-items: center;
+  }
+  .icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .menu-btn { display: none; }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 10px;
+    font-weight: 600; font-size: 15px; text-decoration: none; cursor: pointer; border: 1px solid transparent;
+    transition: transform .15s, box-shadow .2s, background .2s;
+    font-family: inherit;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 35%, transparent); }
+  [data-theme="dark"] .btn-primary { color: #06201d; }
+  .btn-ghost { background: var(--surface); color: var(--text); border-color: var(--line); }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* ---------- Hero ---------- */
+  .hero { padding: 80px 0 56px; position: relative; overflow: hidden; }
+  .hero::before {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 44px 44px; opacity: .45;
+    mask-image: radial-gradient(ellipse at 70% 30%, #000 10%, transparent 65%);
+    -webkit-mask-image: radial-gradient(ellipse at 70% 30%, #000 10%, transparent 65%);
+  }
+  .hero-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 48px; align-items: center; position: relative; }
+  .status {
+    display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600;
+    background: var(--accent-soft); color: var(--accent); padding: 6px 12px; border-radius: 999px; margin-bottom: 20px;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent-2); position: relative; }
+  .dot::after { content:""; position:absolute; inset:-4px; border-radius:50%; border:2px solid var(--accent-2); animation: ping 1.8s infinite; }
+  @keyframes ping { 0%{transform:scale(.6);opacity:1} 100%{transform:scale(1.8);opacity:0} }
+  .hero h1 { font-size: clamp(2.3rem, 5vw, 3.6rem); line-height: 1.08; letter-spacing: -0.03em; font-weight: 800; }
+  .hero h1 .accent { color: var(--accent); }
+  .role-line { font-size: clamp(1.1rem, 2.2vw, 1.4rem); color: var(--muted); margin: 14px 0 18px; min-height: 2em; }
+  .role-line .typed { color: var(--text); font-weight: 600; }
+  .caret { display: inline-block; width: 2px; height: 1.1em; background: var(--accent); vertical-align: -3px; margin-left: 3px; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .hero p.lead { color: var(--muted); font-size: 17px; max-width: 560px; margin-bottom: 28px; }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 26px; color: var(--muted); font-size: 14.5px; }
+  .meta-row span { display: inline-flex; align-items: center; gap: 6px; }
+
+  /* Hero "data card" */
+  .data-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow);
+    padding: 22px; position: relative;
+  }
+  .data-card-head { display: flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+  .data-card-head i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); display: inline-block; }
+  .data-card-head small { margin-left: auto; color: var(--muted); font-size: 12px; }
+  .query { font-size: 13px; background: var(--surface-2); border-radius: 10px; padding: 12px 14px; color: var(--muted); margin-bottom: 16px; line-height: 1.7; }
+  .query .k { color: var(--accent); font-weight: 600; }
+  .query .s { color: #c2410c; }
+  [data-theme="dark"] .query .s { color: #fdba74; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .stat { border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .stat b { display: block; font-size: 28px; font-weight: 800; letter-spacing: -0.02em; color: var(--accent); line-height: 1.1; }
+  .stat > span { font-size: 13px; color: var(--muted); }
+
+  /* ---------- Sections ---------- */
+  section { padding: 72px 0; }
+  .section-head { margin-bottom: 36px; }
+  .eyebrow { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+  .section-head h2 { font-size: clamp(1.7rem, 3.2vw, 2.3rem); letter-spacing: -0.02em; margin-top: 6px; }
+  .section-head p { color: var(--muted); margin-top: 8px; max-width: 640px; }
+  .alt { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+  /* About */
+  .about-grid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 40px; }
+  .about-grid p { color: var(--muted); font-size: 16.5px; margin-bottom: 14px; }
+  .about-grid p strong { color: var(--text); }
+  .highlights { display: grid; gap: 12px; }
+  .hl { display: flex; gap: 14px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+  .hl-ico { width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; font-size: 19px; }
+  .hl h4 { font-size: 15px; }
+  .hl p { font-size: 14px !important; margin: 2px 0 0 !important; }
+
+  /* Skills */
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+  .filter {
+    padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface);
+    color: var(--muted); font-weight: 500; font-size: 14px; cursor: pointer; font-family: inherit;
+  }
+  .filter.active, .filter:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+  .skill {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px;
+    transition: opacity .25s, transform .25s, border-color .2s;
+  }
+  .skill:hover { border-color: var(--accent); }
+  .skill.hidden { display: none; }
+  .skill h4 { font-size: 15px; margin-bottom: 4px; }
+  .skill p { font-size: 13.5px; color: var(--muted); }
+  .tag { display: inline-block; font-size: 11.5px; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 6px; margin-bottom: 8px; }
+
+  /* Experience timeline */
+  .timeline { position: relative; padding-left: 28px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: var(--line); }
+  .job { position: relative; margin-bottom: 18px; }
+  .job::before {
+    content: ""; position: absolute; left: -28px; top: 22px; width: 16px; height: 16px; border-radius: 50%;
+    background: var(--surface); border: 3px solid var(--accent);
+  }
+  .job-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .job-head {
+    width: 100%; text-align: left; background: none; border: 0; color: inherit; font-family: inherit; cursor: pointer;
+    display: flex; gap: 16px; align-items: center; justify-content: space-between; padding: 18px 22px;
+  }
+  .job-head h3 { font-size: 17.5px; }
+  .job-head .org { color: var(--accent); font-weight: 600; font-size: 15px; }
+  .job-right { display: flex; align-items: center; gap: 14px; flex: none; }
+  .date { font-size: 13px; color: var(--muted); background: var(--surface-2); padding: 5px 10px; border-radius: 8px; white-space: nowrap; }
+  .chev { transition: transform .25s; color: var(--muted); }
+  .job.open .chev { transform: rotate(180deg); }
+  .job-body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s ease; }
+  .job.open .job-body { grid-template-rows: 1fr; }
+  .job-body > div { overflow: hidden; }
+  .job-body ul { padding: 0 22px 20px 42px; color: var(--muted); }
+  .job-body li { margin-bottom: 6px; }
+  .job-body li::marker { color: var(--accent); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 22px 20px; }
+  .chip { font-size: 12px; padding: 3px 9px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); }
+  .tl-controls { display: flex; gap: 10px; margin-bottom: 18px; }
+  .link-btn { background: none; border: 0; color: var(--accent); font-weight: 600; cursor: pointer; font-family: inherit; font-size: 14px; }
+
+  /* Projects */
+  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; }
+  .project {
+    background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px;
+    display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s, border-color .2s;
+  }
+  .project:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--accent); }
+  .project-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; gap: 12px; }
+  .project h3 { font-size: 18px; line-height: 1.35; }
+  .badge { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+  .badge.done { background: var(--accent-soft); color: var(--accent); }
+  .badge.wip { background: #fff4e5; color: #b45309; }
+  [data-theme="dark"] .badge.wip { background: #3a2a12; color: #fbbf24; }
+  .project p { color: var(--muted); font-size: 15px; margin-bottom: 14px; }
+  .project ul { color: var(--muted); font-size: 14px; padding-left: 18px; margin-bottom: 16px; }
+  .project ul li::marker { color: var(--accent); }
+  .project .chips { padding: 0; margin-bottom: 18px; }
+  .project-links { margin-top: auto; display: flex; gap: 10px; }
+  .project-links a { font-size: 14px; font-weight: 600; color: var(--accent); text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
+  .project-links a:hover { text-decoration: underline; }
+
+  /* Certs + education */
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: var(--shadow); }
+  .panel h3 { font-size: 17px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px; }
+  .cert { display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px dashed var(--line); }
+  .cert:last-child { border-bottom: 0; }
+  .cert-ico { width: 34px; height: 34px; border-radius: 9px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; flex: none; }
+  .edu-degree { font-size: 18px; font-weight: 700; }
+  .edu-school { color: var(--accent); font-weight: 600; margin: 2px 0 14px; }
+  .gauge { display: flex; align-items: center; gap: 18px; }
+  .ring { width: 96px; height: 96px; flex: none; }
+  .ring circle { fill: none; stroke-width: 9; }
+  .ring .bg { stroke: var(--surface-2); }
+  .ring .fg { stroke: var(--accent); stroke-linecap: round; transform: rotate(-90deg); transform-origin: 50% 50%; transition: stroke-dashoffset 1.4s ease; }
+  .ring text { font-weight: 800; font-size: 20px; fill: var(--text); font-family: inherit; }
+  .gauge-meta { color: var(--muted); font-size: 14.5px; }
+  .gauge-meta b { color: var(--text); }
+
+  /* Contact */
+  .contact-wrap {
+    background: var(--navy); color: #e6edf5; border-radius: 20px; padding: 48px; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 36px; align-items: center;
+  }
+  .contact-wrap::after {
+    content: ""; position: absolute; right: -120px; top: -120px; width: 340px; height: 340px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(45,212,191,.35), transparent 70%);
+  }
+  .contact-wrap h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); letter-spacing: -0.02em; }
+  .contact-wrap p { color: #9fb0c3; margin-top: 10px; }
+  .contact-list { display: grid; gap: 12px; position: relative; z-index: 1; }
+  .c-item {
+    display: flex; align-items: center; gap: 14px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1);
+    padding: 14px 16px; border-radius: 12px;
+  }
+  .c-item .c-ico { width: 38px; height: 38px; border-radius: 10px; background: rgba(45,212,191,.15); color: #5eead4; display: grid; place-items: center; flex: none; }
+  .c-item small { display: block; color: #8193a8; font-size: 12px; }
+  .c-item a, .c-item span.v { color: #fff; text-decoration: none; font-weight: 600; word-break: break-all; }
+  .c-item a:hover { color: #5eead4; }
+  .copy {
+    margin-left: auto; background: transparent; border: 1px solid rgba(255,255,255,.2); color: #cfe0ef; border-radius: 8px;
+    padding: 6px 10px; cursor: pointer; font-size: 12.5px; font-family: inherit; flex: none;
+  }
+  .copy:hover { border-color: #5eead4; color: #5eead4; }
+
+  footer { padding: 32px 0; color: var(--muted); font-size: 14px; text-align: center; }
+
+  /* Toast */
+  .toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
+    background: var(--text); color: var(--bg); padding: 10px 18px; border-radius: 10px; font-weight: 600; font-size: 14px;
+    transition: opacity .25s, transform .25s; z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* Back to top */
+  .to-top {
+    position: fixed; right: 22px; bottom: 22px; width: 44px; height: 44px; border-radius: 12px; border: 1px solid var(--line);
+    background: var(--surface); color: var(--accent); box-shadow: var(--shadow); cursor: pointer; display: grid; place-items: center;
+    opacity: 0; pointer-events: none; transition: opacity .25s; z-index: 40;
+  }
+  .to-top.show { opacity: 1; pointer-events: auto; }
+
+  /* Reveal */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    html { scroll-behavior: auto; }
+    .dot::after, .caret { animation: none; }
+  }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 900px) {
+    .hero-grid, .about-grid, .two-col, .contact-wrap { grid-template-columns: 1fr; }
+    .contact-wrap { padding: 32px 22px; }
+    .menu-btn { display: grid; }
+    .nav-links {
+      position: absolute; top: 64px; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
+      background: var(--surface); border-bottom: 1px solid var(--line); padding: 8px 16px 14px;
+      display: none;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a { display: block; padding: 12px; }
+    .nav-actions .btn { display: none; }
+  }
+  @media (max-width: 560px) {
+    .hero { padding-top: 48px; }
+    .job-head { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .job-right { width: 100%; justify-content: space-between; }
+    .projects { grid-template-columns: 1fr; }
+    section { padding: 56px 0; }
+  }
+
+  /* ---------- Print (recruiters printing the page) ---------- */
+  @media print {
+    nav, .to-top, .toast, .hero-ctas, .filters, .tl-controls, .copy, .theme-toggle { display: none !important; }
+    .reveal { opacity: 1 !important; transform: none !important; }
+    .job-body { grid-template-rows: 1fr !important; }
+    body { background: #fff; color: #000; }
+    .contact-wrap { background: #fff; color: #000; border: 1px solid #ccc; }
+    .contact-wrap::after { display: none; }
+    .c-item a, .c-item span.v { color: #000; }
+  }
+</style>
 </head>
 <body>
-    <!-- Header Section - Update name and title here -->
-    <header>
-        <div class="container">
-            <div class="header-content">
-                <h1>Jagan Padmanabhan</h1>
-                <p>Professional & Personal Website</p>
-            </div>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="container nav-inner">
+    <a href="#top" class="brand"><span class="brand-badge">PJ</span><span>Padmanabhan Jagan</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#credentials">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-primary" href="Padmanabhan_Jagan_Resume.pdf" download style="padding:9px 14px;font-size:14px">Resume ↓</a>
+      <button class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <div class="status"><span class="dot"></span> Open to Data Analyst opportunities</div>
+      <h1>Hi, I'm <span class="accent">Padmanabhan Jagan</span></h1>
+      <div class="role-line">I work as a <span class="typed" id="typed"></span><span class="caret"></span></div>
+      <p class="lead">I turn messy, large datasets into accurate, audit-ready information. I have 6+ years of experience across data validation, database administration, reporting and compliance for business and academic operations.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="Padmanabhan_Jagan_Resume.pdf" download>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M7 10l5 5 5-5"/><path d="M12 15V3"/></svg>
+          Download Resume
+        </a>
+        <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        <a class="btn btn-ghost" href="https://github.com/PadmanabhanJagan" target="_blank" rel="noopener">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+          GitHub
+        </a>
+      </div>
+      <div class="meta-row">
+        <span>📍 Chittoor, Andhra Pradesh</span>
+        <span>🎓 BCA, Manipal University</span>
+        <span>🐍 Python · 📊 Excel</span>
+      </div>
+    </div>
+
+    <div class="data-card reveal" aria-label="Career summary at a glance">
+      <div class="data-card-head"><i></i><i></i><i></i><small class="mono">career_summary.sql</small></div>
+      <div class="query mono">
+        <span class="k">SELECT</span> years, records, impact<br>
+        <span class="k">FROM</span> career<br>
+        <span class="k">WHERE</span> name = <span class="s">'Padmanabhan Jagan'</span>;
+      </div>
+      <div class="stats">
+        <div class="stat"><b><span class="count" data-to="6">0</span>+</b><span>Years of experience</span></div>
+        <div class="stat"><b><span class="count" data-to="3000" data-format="comma">0</span>+</b><span>Student profiles onboarded</span></div>
+        <div class="stat"><b><span class="count" data-to="15">0</span>%</b><span>Gain in data-mapping accuracy</span></div>
+        <div class="stat"><b><span class="count" data-to="3">0</span></b><span>Organisations served</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section id="about" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">About</div>
+      <h2>Accurate data, ready for the people who rely on it</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm a <strong>Data Analyst and Data Operations professional</strong> with more than six years of experience across e-commerce, engineering education and university administration. My work centres on keeping large datasets <strong>clean, consistent and trustworthy</strong>, and on turning them into reports that leadership and auditors can act on.</p>
+        <p>I've analysed e-commerce data at <strong>KRIYA IT</strong>, run database and biometric onboarding for over <strong>3,000 students</strong> at an engineering college, and managed student and employee records in the <strong>Digii ERP</strong> at The Apollo University.</p>
+        <p>My toolkit is <strong>Python (Pandas, NumPy)</strong> and <strong>advanced Excel</strong>, and I keep up with new tools, most recently Generative AI and prompt engineering for data analysis.</p>
+      </div>
+      <div class="highlights reveal">
+        <div class="hl"><div class="hl-ico">✔</div><div><h4>Data quality first</h4><p>Validation, cleansing and reconciliation to catch errors before they reach a report.</p></div></div>
+        <div class="hl"><div class="hl-ico">📑</div><div><h4>Audit &amp; compliance ready</h4><p>Audit-ready reports and compliance documentation for regulatory reviews.</p></div></div>
+        <div class="hl"><div class="hl-ico">⚙</div><div><h4>Process improvement</h4><p>Root-cause analysis and workflow fixes that keep data accurate over time.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Skills</div>
+      <h2>What I bring to a data team</h2>
+      <p>Filter by category to see the skills you're hiring for.</p>
+    </div>
+    <div class="filters reveal" role="tablist" aria-label="Filter skills">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="tech">Technical</button>
+      <button class="filter" data-filter="data">Data Management</button>
+      <button class="filter" data-filter="business">Reporting &amp; Business</button>
+    </div>
+    <div class="skills-grid reveal" id="skillsGrid">
+      <div class="skill" data-cat="tech"><span class="tag">Technical</span><h4>Python</h4><p>Pandas, NumPy and Jupyter Notebook for analysis and cleansing.</p></div>
+      <div class="skill" data-cat="tech"><span class="tag">Technical</span><h4>Microsoft Excel</h4><p>Pivot Tables, VLOOKUP, INDEX/MATCH and lookup functions.</p></div>
+      <div class="skill" data-cat="tech"><span class="tag">Technical</span><h4>Database Administration</h4><p>Uploads, record maintenance and user account management.</p></div>
+      <div class="skill" data-cat="tech"><span class="tag">Technical</span><h4>Digii LMS / ERP &amp; CampX</h4><p>Institutional platforms for student and employee data.</p></div>
+      <div class="skill" data-cat="data"><span class="tag">Data Management</span><h4>Data Validation</h4><p>Record verification against source systems and government portals.</p></div>
+      <div class="skill" data-cat="data"><span class="tag">Data Management</span><h4>Data Cleansing</h4><p>Cleansing rules that raised data-mapping accuracy by 15%.</p></div>
+      <div class="skill" data-cat="data"><span class="tag">Data Management</span><h4>Data Reconciliation</h4><p>Regular quality checks to keep records consistent across systems.</p></div>
+      <div class="skill" data-cat="data"><span class="tag">Data Management</span><h4>Data Quality &amp; Governance</h4><p>Mapping standards, quality rules and governance support.</p></div>
+      <div class="skill" data-cat="business"><span class="tag">Reporting &amp; Business</span><h4>Reporting &amp; Dashboards</h4><p>Operational reports for leadership and administrative teams.</p></div>
+      <div class="skill" data-cat="business"><span class="tag">Reporting &amp; Business</span><h4>Audit Support &amp; Compliance</h4><p>Audit-ready documentation and compliance tracking.</p></div>
+      <div class="skill" data-cat="business"><span class="tag">Reporting &amp; Business</span><h4>Root Cause Analysis</h4><p>Finding the source of discrepancies and process gaps.</p></div>
+      <div class="skill" data-cat="business"><span class="tag">Reporting &amp; Business</span><h4>Stakeholder Management</h4><p>Turning data requests into clear outputs for business users.</p></div>
+      <div class="skill" data-cat="business"><span class="tag">Reporting &amp; Business</span><h4>Workflow Optimization</h4><p>Process improvement that cuts rework and errors.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Experience</div>
+      <h2>Where I've worked</h2>
+      <p>Click a role to see the details.</p>
+    </div>
+    <div class="tl-controls"><button class="link-btn" id="expandAll">Expand all</button><span style="color:var(--line)">|</span><button class="link-btn" id="collapseAll">Collapse all</button></div>
+    <div class="timeline">
+      <div class="job open reveal">
+        <div class="job-card">
+          <button class="job-head" aria-expanded="true">
+            <div><h3>Office Assistant (Data Operations)</h3><div class="org">The Apollo University</div></div>
+            <div class="job-right"><span class="date">Sep 2025 – Sep 2026</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+          </button>
+          <div class="job-body"><div>
+            <ul>
+              <li>Managed and maintained large student and employee databases in the Digii ERP system.</li>
+              <li>Generated operational reports and extracted data for academic leadership and administrative teams.</li>
+              <li>Performed data validation, record maintenance and user account management.</li>
+              <li>Resolved data discrepancies, identity-verification issues and system-related incidents.</li>
+              <li>Supported institutional reporting requirements and improved overall data accuracy.</li>
+            </ul>
+            <div class="chips"><span class="chip">Digii ERP</span><span class="chip">Reporting</span><span class="chip">Data Validation</span><span class="chip">Incident Resolution</span></div>
+          </div></div>
         </div>
-    </header>
-    
-    <!-- Navigation Menu - Add more links as needed -->
-    <nav>
+      </div>
+
+      <div class="job reveal">
+        <div class="job-card">
+          <button class="job-head" aria-expanded="false">
+            <div><h3>Computer Operator / Database Administrator</h3><div class="org">Sri Venkateswara College of Engineering &amp; Technology</div></div>
+            <div class="job-right"><span class="date">Dec 2019 – Oct 2022</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+          </button>
+          <div class="job-body"><div>
+            <ul>
+              <li>Managed onboarding and biometric registration for more than 3,000 student profiles.</li>
+              <li>Performed database uploads, record verification and data validation through government portals.</li>
+              <li>Prepared audit-ready reports and compliance documentation for regulatory reviews.</li>
+              <li>Provided application support and system troubleshooting for institutional platforms.</li>
+              <li>Improved data consistency through regular quality checks and reconciliation.</li>
+            </ul>
+            <div class="chips"><span class="chip">Database Administration</span><span class="chip">Government Portals</span><span class="chip">Audit Reports</span><span class="chip">Reconciliation</span></div>
+          </div></div>
+        </div>
+      </div>
+
+      <div class="job reveal">
+        <div class="job-card">
+          <button class="job-head" aria-expanded="false">
+            <div><h3>Data Analyst</h3><div class="org">KRIYA IT Pvt Ltd</div></div>
+            <div class="job-right"><span class="date">Mar 2017 – Mar 2019</span><svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></div>
+          </button>
+          <div class="job-body"><div>
+            <ul>
+              <li>Analyzed large e-commerce datasets and maintained data mapping standards.</li>
+              <li>Developed data cleansing rules that improved data mapping accuracy by 15%.</li>
+              <li>Identified data quality issues, inconsistencies and process gaps through analysis.</li>
+              <li>Created reports and analytical outputs for business stakeholders.</li>
+              <li>Supported data governance initiatives and maintained compliance with quality standards.</li>
+            </ul>
+            <div class="chips"><span class="chip">E-commerce Data</span><span class="chip">Data Cleansing</span><span class="chip">Data Mapping</span><span class="chip">Governance</span></div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Projects</div>
+      <h2>Hands-on work</h2>
+      <p>Personal projects on my GitHub.</p>
+    </div>
+    <div class="projects">
+      <article class="project reveal">
+        <div class="project-top">
+          <h3>Automated Smart Irrigation &amp; Crop Health Monitoring System</h3>
+          <span class="badge done">Completed</span>
+        </div>
+        <p>A machine-learning model that predicts crop health from field, soil, weather and vegetation-index data, with a simple app for making predictions.</p>
         <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#projects">Projects</a></li>
+          <li>Cleaned and explored a dataset of 212,000+ records, filling missing values with median imputation.</li>
+          <li>Trained a Random Forest classifier on features such as NDVI, canopy coverage, pest damage and water flow.</li>
+          <li>Evaluated the model with accuracy, a classification report and a confusion matrix, and charted feature importance.</li>
+          <li>Saved the model and served predictions through a Flask API and a Streamlit app.</li>
         </ul>
-    </nav>
-    
-    <!-- About Section - Customize content here -->
-    <section id="about" class="section-white">
-        <div class="container">
-            <h2>About Me</h2>
-            <div class="about-content">
-                <p>Welcome to my personal website. This space is designed to showcase my professional journey, share my thoughts, and connect with like-minded individuals. I believe in continuous learning and growth, both personally and professionally.</p>
-                <p class="mt-2">Feel free to explore and get in touch if you'd like to connect or collaborate on interesting projects.</p>
-            </div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Matplotlib</span><span class="chip">Flask</span><span class="chip">Streamlit</span></div>
+        <div class="project-links">
+          <a href="https://github.com/PadmanabhanJagan/Automated-Smart-Irrigation-and-Crop-Health-Monitoring-System" target="_blank" rel="noopener">View code on GitHub →</a>
         </div>
-    </section>
-    
-    <!-- Contact Section - Update contact information here -->
-    <section id="contact" class="section-gray">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <div class="contact-info">
-                <div class="contact-item">
-                    <i>📍</i>
-                    <h3>Location</h3>
-                    <p>Chittoor, Andhra Pradesh – 517 127</p>
-                </div>
-                <div class="contact-item">
-                    <i>📧</i>
-                    <h3>Email</h3>
-                    <p><a href="mailto:jagan@gmail.com">jagan@gmail.com</a></p>
-                </div>
-                <div class="contact-item">
-                    <i>📱</i>
-                    <h3>Phone</h3>
-                    <p>+91 9876543210</p>
-                </div>
-            </div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">
+          <h3>Book Recommender System</h3>
+          <span class="badge wip">In progress</span>
         </div>
-    </section>
-    
-    <!-- Projects/Experience Section - Ready for future content -->
-    <section id="projects" class="section-white">
-        <div class="container">
-            <div class="placeholder-section">
-                <h2>Projects & Experience</h2>
-                <p>This section is ready for your projects, work experience, or portfolio items.</p>
-                <p>Simply replace this placeholder content with your actual projects and achievements.</p>
-            </div>
+        <p>A recommendation system that suggests books to readers. The repository is set up and the work is in progress.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Recommender Systems</span></div>
+        <div class="project-links">
+          <a href="https://github.com/PadmanabhanJagan/Book-Recommender-System" target="_blank" rel="noopener">View repository →</a>
         </div>
-    </section>
-    
-    <!-- Footer - Update copyright and links as needed -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Jagan Padmanabhan. All rights reserved.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EDUCATION & CERTS ================= -->
+<section id="credentials" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Education &amp; Certifications</div>
+      <h2>Always learning</h2>
+    </div>
+    <div class="two-col">
+      <div class="panel reveal">
+        <h3>🎓 Education</h3>
+        <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+        <div class="edu-school">Manipal University · 2022 – 2025</div>
+        <div class="gauge">
+          <svg class="ring" viewBox="0 0 100 100" aria-label="CGPA 7.97 out of 10">
+            <circle class="bg" cx="50" cy="50" r="42"/>
+            <circle class="fg" id="cgpaRing" cx="50" cy="50" r="42" stroke-dasharray="263.9" stroke-dashoffset="263.9"/>
+            <text x="50" y="57" text-anchor="middle">7.97</text>
+          </svg>
+          <div class="gauge-meta"><b>CGPA 7.97</b> / 10<br>Completed alongside full-time data and database work.</div>
         </div>
-    </footer>
-    
-    <!-- Smooth Scrolling Script - Enhances navigation experience -->
-    <script>
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-        
-        // Add active navigation highlighting (optional enhancement)
-        window.addEventListener('scroll', function() {
-            const sections = document.querySelectorAll('section[id]');
-            const navLinks = document.querySelectorAll('nav a');
-            
-            let current = '';
-            sections.forEach(section => {
-                const sectionTop = section.offsetTop - 100;
-                const sectionHeight = section.offsetHeight;
-                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
-                    current = section.getAttribute('id');
-                }
-            });
-            
-            navLinks.forEach(link => {
-                link.style.color = '#333';
-                if (link.getAttribute('href') === `#${current}`) {
-                    link.style.color = '#667eea';
-                }
-            });
-        });
-    </script>
+      </div>
+      <div class="panel reveal">
+        <h3>📜 Certifications</h3>
+        <div class="cert"><div class="cert-ico">📊</div><div>Advanced Microsoft Excel</div></div>
+        <div class="cert"><div class="cert-ico">🤖</div><div>Data Analysis with ChatGPT</div></div>
+        <div class="cert"><div class="cert-ico">✍</div><div>Prompt Engineering for ChatGPT</div></div>
+        <div class="cert"><div class="cert-ico">✨</div><div>Introduction to Generative AI</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-wrap reveal">
+      <div style="position:relative;z-index:1">
+        <div class="eyebrow" style="color:#5eead4">Contact</div>
+        <h2>Let's talk about your data team</h2>
+        <p>I'm open to Data Analyst, Data Operations and Database Administration roles. Email or call me, or download my resume.</p>
+        <div class="hero-ctas" style="margin-top:22px">
+          <a class="btn btn-primary" href="mailto:maruthijagan822@gmail.com?subject=Opportunity%20for%20Padmanabhan%20Jagan" style="background:#2dd4bf;color:#06201d">Send an email</a>
+          <a class="btn btn-ghost" href="Padmanabhan_Jagan_Resume.pdf" download style="background:transparent;color:#fff;border-color:rgba(255,255,255,.25)">Download Resume</a>
+        </div>
+      </div>
+      <div class="contact-list">
+        <div class="c-item">
+          <div class="c-ico">✉</div>
+          <div><small>Email</small><a href="mailto:maruthijagan822@gmail.com">maruthijagan822@gmail.com</a></div>
+          <button class="copy" data-copy="maruthijagan822@gmail.com">Copy</button>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">☎</div>
+          <div><small>Phone</small><a href="tel:+916281700192">+91 62817 00192</a></div>
+          <button class="copy" data-copy="+91 62817 00192">Copy</button>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">📍</div>
+          <div><small>Location</small><span class="v">Chittoor, Andhra Pradesh, India</span></div>
+        </div>
+        <div class="c-item">
+          <div class="c-ico">⌥</div>
+          <div><small>GitHub</small><a href="https://github.com/PadmanabhanJagan" target="_blank" rel="noopener">github.com/PadmanabhanJagan</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">© <span id="year">2026</span> Padmanabhan Jagan · Built with HTML, CSS &amp; JavaScript · Hosted on GitHub Pages</div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+<div class="toast" id="toast">Copied!</div>
+
+<script>
+(function () {
+  // ----- Theme (remembers choice; follows system by default) -----
+  const root = document.documentElement;
+  const moon = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+  const sun = '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>';
+  const icon = document.getElementById('themeIcon');
+  function setTheme(t) { root.setAttribute('data-theme', t); icon.innerHTML = t === 'dark' ? sun : moon; }
+  let saved = null;
+  try { saved = localStorage.getItem('pj-theme'); } catch (e) {}
+  setTheme(saved || (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+  document.getElementById('themeToggle').addEventListener('click', () => {
+    const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    setTheme(next);
+    try { localStorage.setItem('pj-theme', next); } catch (e) {}
+  });
+
+  // ----- Mobile menu -----
+  const navLinks = document.getElementById('navLinks');
+  document.getElementById('menuBtn').addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // ----- Typing effect -----
+  const roles = ['Data Analyst', 'Data Operations Specialist', 'Database Administrator', 'Data Quality Champion'];
+  const typed = document.getElementById('typed');
+  const reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce) { typed.textContent = roles[0]; }
+  else {
+    let r = 0, i = 0, del = false;
+    (function tick() {
+      const word = roles[r];
+      typed.textContent = word.slice(0, i);
+      if (!del && i < word.length) { i++; setTimeout(tick, 70); }
+      else if (!del) { del = true; setTimeout(tick, 1600); }
+      else if (i > 0) { i--; setTimeout(tick, 35); }
+      else { del = false; r = (r + 1) % roles.length; setTimeout(tick, 300); }
+    })();
+  }
+
+  // ----- Count-up stats -----
+  function countUp(el) {
+    const to = +el.dataset.to, comma = el.dataset.format === 'comma';
+    const fmt = n => comma ? n.toLocaleString('en-IN') : String(n);
+    if (reduce) { el.textContent = fmt(to); return; }
+    const start = performance.now(), dur = 1400;
+    (function step(now) {
+      const p = Math.min((now - start) / dur, 1), eased = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmt(Math.round(to * eased));
+      if (p < 1) requestAnimationFrame(step);
+    })(start);
+  }
+
+  // ----- Reveal on scroll + triggers -----
+  const ring = document.getElementById('cgpaRing');
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('in');
+      e.target.querySelectorAll('.count').forEach(countUp);
+      if (e.target.contains(ring)) ring.style.strokeDashoffset = 263.9 * (1 - 7.97 / 10);
+      io.unobserve(e.target);
+    });
+  }, { threshold: 0.15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  // ----- Skill filters -----
+  document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.skill').forEach(s => s.classList.toggle('hidden', f !== 'all' && s.dataset.cat !== f));
+  }));
+
+  // ----- Experience accordion -----
+  const jobs = document.querySelectorAll('.job');
+  function setOpen(job, open) { job.classList.toggle('open', open); job.querySelector('.job-head').setAttribute('aria-expanded', open); }
+  jobs.forEach(job => job.querySelector('.job-head').addEventListener('click', () => setOpen(job, !job.classList.contains('open'))));
+  document.getElementById('expandAll').addEventListener('click', () => jobs.forEach(j => setOpen(j, true)));
+  document.getElementById('collapseAll').addEventListener('click', () => jobs.forEach(j => setOpen(j, false)));
+
+  // ----- Copy to clipboard -----
+  const toast = document.getElementById('toast');
+  function showToast(msg) { toast.textContent = msg; toast.classList.add('show'); setTimeout(() => toast.classList.remove('show'), 1600); }
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); showToast('Copied: ' + b.dataset.copy); }
+    catch (e) { showToast(b.dataset.copy); }
+  }));
+
+  // ----- Active nav link + back to top -----
+  const sections = [...document.querySelectorAll('section[id]')];
+  const links = [...document.querySelectorAll('.nav-links a')];
+  const toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY + 120;
+    let current = '';
+    sections.forEach(s => { if (y >= s.offsetTop) current = s.id; });
+    links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + current));
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, { passive: true });
+  toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' }));
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
 </body>
 </html>
