@@ -70,6 +70,17 @@
   .open { font-size: 13.5px; font-weight: 600; color: var(--accent); text-decoration: none; white-space: nowrap; }
   .open:hover { text-decoration: underline; }
 
+  /* Icon view (default) */
+  .views { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--surface); }
+  .views button { border: 0; background: none; color: var(--muted); padding: 10px 12px; cursor: pointer; display: grid; place-items: center; }
+  .views button.active { background: var(--accent-soft); color: var(--accent); }
+  .grid.icons { grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 14px; }
+  .icon-tile { display: flex; flex-direction: column; align-items: center; gap: 8px; text-decoration: none; color: var(--text); padding: 14px 6px 12px; border-radius: 14px; border: 1px solid transparent; transition: background .2s, border-color .2s, transform .2s; }
+  .icon-tile:hover { background: var(--surface); border-color: var(--line); transform: translateY(-3px); box-shadow: var(--shadow); }
+  .icon-box { width: 60px; height: 60px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); display: grid; place-items: center; position: relative; box-shadow: var(--shadow); font-weight: 800; font-size: 22px; color: var(--accent); }
+  .icon-box img { width: 32px; height: 32px; position: absolute; background: var(--surface); }
+  [data-theme="dark"] .icon-box img { background: #fff; border-radius: 6px; padding: 2px; }
+  .icon-label { font-size: 12.5px; font-weight: 500; text-align: center; line-height: 1.3; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
   .empty { grid-column: 1 / -1; text-align: center; padding: 64px 24px; border: 2px dashed var(--line); border-radius: var(--radius); color: var(--muted); }
   .empty b { display: block; color: var(--text); font-size: 18px; margin-bottom: 6px; }
   footer { padding: 28px 0; color: var(--muted); font-size: 14px; text-align: center; border-top: 1px solid var(--line); }
@@ -108,6 +119,10 @@
       <option value="old">Oldest first</option>
       <option value="az">Title A–Z</option>
     </select>
+    <div class="views" role="group" aria-label="View">
+      <button id="viewIcons" class="active" title="Icon view" aria-label="Icon view"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></button>
+      <button id="viewCards" title="Card view" aria-label="Card view"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
   </div>
   <div class="filters" id="filters"></div>
   <div class="grid" id="grid"></div>
@@ -163,6 +178,19 @@
     }
     if (!list.length) { grid.innerHTML = '<div class="empty"><b>No matches</b>Try a different search or category.</div>'; return; }
 
+    grid.classList.toggle('icons', view === 'icons');
+    if (view === 'icons') {
+      grid.innerHTML = list.map(i => {
+        const h = host(i.url), url = safeUrl(i.url), name = i.title || h || 'Untitled';
+        const tip = [name, i.note, i.category].filter(Boolean).join(' — ');
+        return `<a class="icon-tile" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="${esc(tip)}">
+          <span class="icon-box">${esc(name.trim().charAt(0).toUpperCase())}${h ? `<img src="https://www.google.com/s2/favicons?domain=${encodeURIComponent(h)}&sz=64" alt="" loading="lazy" onerror="this.remove()">` : ''}</span>
+          <span class="icon-label">${esc(name)}</span>
+        </a>`;
+      }).join('');
+      return;
+    }
+
     grid.innerHTML = list.map(i => {
       const h = host(i.url), url = safeUrl(i.url);
       return `<article class="card">
@@ -177,6 +205,18 @@
       </article>`;
     }).join('');
   }
+
+  // ----- View toggle (icons by default, remembered) -----
+  let view = 'icons';
+  try { view = localStorage.getItem('pj-study-view') || 'icons'; } catch (e) {}
+  const vI = document.getElementById('viewIcons'), vC = document.getElementById('viewCards');
+  function setView(v) {
+    view = v; vI.classList.toggle('active', v === 'icons'); vC.classList.toggle('active', v === 'cards');
+    try { localStorage.setItem('pj-study-view', v); } catch (e) {}
+    if (items.length) render();
+  }
+  vI.onclick = () => setView('icons'); vC.onclick = () => setView('cards');
+  setView(view);
 
   q.addEventListener('input', render);
   sortSel.addEventListener('change', render);

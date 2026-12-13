@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "title": "Turnitout Humanizer",
+    "url": "https://github.com/AhmadHassan-BTed/Turnitout-Humanizer",
+    "category": "Tools",
+    "tags": ["GitHub", "Python", "FastAPI", "Streamlit"],
+    "note": "Rule-based Python tool that rewrites DOCX, LaTeX, Markdown and code files to lower plagiarism and AI-detection scores.",
+    "added": "2026-12-13"
+  }
+]
